@@ -3,7 +3,6 @@ import { AnimatePresence, motion } from 'framer-motion'
 import Reveal from './Reveal'
 import { FILTERS, PROJECTS } from '../data'
 
-// Spotlight die de muis volgt over de kaart
 const spotlight = (e) => {
   const r = e.currentTarget.getBoundingClientRect()
   e.currentTarget.style.setProperty('--mx', `${e.clientX - r.left}px`)
