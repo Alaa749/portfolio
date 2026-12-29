@@ -1,4 +1,3 @@
-// Gedeelde muispositie (-1 tot 1) voor alle 3D-scènes
 export const mouse = { x: 0, y: 0 }
 
 if (typeof window !== 'undefined') {
